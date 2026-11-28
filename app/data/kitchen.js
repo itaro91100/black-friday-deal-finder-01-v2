@@ -1,0 +1,103 @@
+// Friday Beacon deals: Kitchen (6 deals). Every deal was found
+// and price-checked on 28 November 2026; see ../deals.js for the field
+// guide and how the full list's order is assembled.
+import { CHECKED_AT } from "./checked-at.js";
+
+export const kitchenDeals = [
+  {
+    id: "ninja-airfryer-xl-amazon",
+    product: "Ninja Air Fryer XL",
+    title: "Ninja Air Fryer XL",
+    store: "Amazon",
+    category: "Kitchen",
+    price: 89.99,
+    was: 179.99,
+    url: "https://www.amazon.com/s?k=Ninja+Air+Fryer+XL",
+    checked: CHECKED_AT,
+    source: "PopSci Amazon Black Friday deals, 24 Nov 2026",
+    verdict: "strong",
+    note: "Half price — the XL air fryer for $89.99.",
+    evidence: "PopSci reports $89.99, half its $179.99 list price.",
+    ends: "Cyber Monday, 30 Nov 2026"
+  },
+  {
+    id: "ninja-airfryer-pro-amazon",
+    product: "Ninja Air Fryer Pro 4-in-1",
+    title: "Ninja Air Fryer Pro 4-in-1",
+    store: "Amazon",
+    category: "Kitchen",
+    price: 79,
+    was: 129,
+    url: "https://www.amazon.com/s?k=Ninja+Air+Fryer+Pro+4-in-1",
+    checked: CHECKED_AT,
+    source: "Top10-Best Black Friday deals, Nov 2026",
+    verdict: "solid",
+    note: "39% off the 4-in-1 air fryer.",
+    evidence: "Top10-Best reports $79 at Amazon (was $129).",
+    ends: "Cyber Monday, 30 Nov 2026"
+  },
+  {
+    id: "kitchenaid-artisan-amazon",
+    product: "KitchenAid Artisan 5-quart tilt-head stand mixer",
+    title: "KitchenAid Artisan 5-quart tilt-head stand mixer",
+    store: "Amazon",
+    category: "Kitchen",
+    price: 349,
+    was: 499.99,
+    url: "https://www.amazon.com/s?k=KitchenAid+Artisan+5-quart+stand+mixer",
+    checked: CHECKED_AT,
+    source: "PopSci Amazon Black Friday deals, 24 Nov 2026; BuzzFeed Amazon deals, Nov 2026",
+    verdict: "solid",
+    note: "30% off the classic Artisan — a best price in over a year in most colors.",
+    evidence: "PopSci reports $349.00 (was $499.99); BuzzFeed calls $349.95 a best price in over a year.",
+    ends: "Cyber Monday, 30 Nov 2026"
+  },
+  {
+    id: "kitchenaid-classic-target",
+    product: "KitchenAid Classic 4.5-quart tilt-head stand mixer",
+    title: "KitchenAid Classic 4.5-quart tilt-head stand mixer",
+    store: "Target",
+    category: "Kitchen",
+    price: 279.99,
+    was: 399.99,
+    url: "https://www.target.com/s?searchTerm=KitchenAid+Classic+stand+mixer",
+    checked: CHECKED_AT,
+    source: "PopSci Amazon Black Friday deals, 24 Nov 2026; Topsave, 27 Nov 2026",
+    verdict: "solid",
+    note: "30% off the Classic 4.5-quart mixer.",
+    evidence: "PopSci reports $279.99 (was $399.99); Topsave confirms $279.99 at Target.",
+    ends: "Sale ends 29 Nov 2026"
+  },
+  {
+    id: "breville-barista-express-amazon",
+    product: "Breville Barista Express espresso machine",
+    title: "Breville Barista Express espresso machine",
+    store: "Amazon",
+    category: "Kitchen",
+    price: 494.95,
+    was: 699.95,
+    url: "https://www.amazon.com/s?k=Breville+Barista+Express+espresso+machine",
+    checked: CHECKED_AT,
+    source: "PopSci Amazon Black Friday deals, 24 Nov 2026",
+    verdict: "solid",
+    note: "$205 off the Barista Express.",
+    evidence: "PopSci reports $494.95 (was $699.95) in its Amazon top deals.",
+    ends: "Cyber Monday, 30 Nov 2026"
+  },
+  {
+    id: "lodge-dutch-oven-amazon",
+    product: "Lodge 6-quart enameled cast iron Dutch oven",
+    title: "Lodge 6-quart enameled cast iron Dutch oven",
+    store: "Amazon",
+    category: "Kitchen",
+    price: 69.99,
+    was: 89.9,
+    url: "https://www.amazon.com/s?k=Lodge+6-quart+enameled+cast+iron+Dutch+oven",
+    checked: CHECKED_AT,
+    source: "PopSci Amazon Black Friday deals, 24 Nov 2026",
+    verdict: "solid",
+    note: "22% off the enameled Dutch oven.",
+    evidence: "PopSci reports $69.99 (was $89.90).",
+    ends: "Cyber Monday, 30 Nov 2026"
+  },
+];

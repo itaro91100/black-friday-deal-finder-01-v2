@@ -1,0 +1,8 @@
+01-cover chrome exit 0 True
+02-tvs chrome exit 0 True
+03-deal chrome exit 0 True
+04-phone chrome exit 0 True
+01-cover (1280, 900) 178991 bytes
+02-tvs (1280, 900) 183981 bytes
+03-deal (1280, 1000) 121874 bytes
+04-phone (390, 844) 55865 bytes

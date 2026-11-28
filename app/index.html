@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Beacon — Real Black Friday &amp; Cyber Monday Deals</title>
+<meta name="description" content="50+ real Black Friday and Cyber Monday deals, each price-checked on 28 November 2026 with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">Friday Beacon</a>
+    <p class="tagline">Real Black Friday &amp; Cyber Monday deals, checked today — with an honest verdict on each one.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-inner">
+    <input id="search" type="search" placeholder="Search deals — try “AirPods”, “OLED”, “Dyson”…" autocomplete="off" aria-label="Search deals">
+    <div class="filter-row">
+      <label>Category
+        <select id="category" aria-label="Filter by category"></select>
+      </label>
+      <label>Store
+        <select id="store" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="pct">Biggest % off first</option>
+          <option value="saved">Biggest $ saved first</option>
+          <option value="price">Lowest price first</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+      <label class="toggle"><input id="newlows" type="checkbox"> New lows only</label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+</section>
+<main id="beacon"></main>
+<footer class="colophon">
+  <p>Every price on this page was read on <strong>28 November 2026</strong> in a deals source that names the store, or in the store's own listing as reported by that source. Prices move fast on Black Friday weekend — confirm the price at checkout. Deals run through Cyber Monday, 30 November 2026, unless a store ends its sale sooner.</p>
+  <p><a href="#/compare">Compare the same product across stores</a> · <a href="#/">All deals</a></p>
+</footer>
+</body>
+</html>
